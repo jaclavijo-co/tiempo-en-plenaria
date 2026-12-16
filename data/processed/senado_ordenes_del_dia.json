@@ -4551,6 +4551,22 @@
    "menciones_control_politico": 0,
    "video": [],
    "aplazada": null
+  },
+  {
+   "fecha": "2026-12-16",
+   "tipo": "plenaria",
+   "documento": "orden-del-dia-16-de-diciembre-2026",
+   "hora_citacion": "10:00a.m.",
+   "proyectos": [
+    {
+     "id": "PL 328/2026 S",
+     "camara": "477/2026 C",
+     "titulo": "Por la cual se expide la ley de rescate económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones."
+    }
+   ],
+   "menciones_control_politico": 0,
+   "video": [],
+   "aplazada": null
   }
  ],
  "proyectos": [
@@ -5031,6 +5047,13 @@
    "ultima": "2026-11-03"
   },
   {
+   "id": "PL 328/2026 S",
+   "titulo": "Por la cual se expide la ley de rescate económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones.",
+   "veces_en_orden_del_dia": 2,
+   "primera": "2026-12-15",
+   "ultima": "2026-12-16"
+  },
+  {
    "id": "PL 044/2026 S",
    "titulo": "Por medio del cual se establece el plan nacional para la atención integral de la EPOC y otras enfermedades respiratorias",
    "veces_en_orden_del_dia": 1,
@@ -5078,13 +5101,6 @@
    "veces_en_orden_del_dia": 1,
    "primera": "2026-09-22",
    "ultima": "2026-09-22"
-  },
-  {
-   "id": "PL 328/2026 S",
-   "titulo": "Por la cual se expide la ley de rescate económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones.",
-   "veces_en_orden_del_dia": 1,
-   "primera": "2026-12-15",
-   "ultima": "2026-12-15"
   },
   {
    "id": "PL 345/2024 S",
